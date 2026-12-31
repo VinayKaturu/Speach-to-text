@@ -1,0 +1,10 @@
+deepgram-sdk
+faster-whisper
+groq
+httpx
+ipython
+numpy
+ollama
+psutil
+sounddevice
+pypdf
